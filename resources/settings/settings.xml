@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<settings>
+    <!-- Un campo de texto editable en Garmin Connect mobile -> Configuracion
+         de la app. propertyKey enlaza con la propiedad proxyUrl. -->
+    <setting propertyKey="@Properties.proxyUrl" title="@Strings.ProxyUrlTitle">
+        <settingConfig type="alphaNumeric" />
+    </setting>
+</settings>

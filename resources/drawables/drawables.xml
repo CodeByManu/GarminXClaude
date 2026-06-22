@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<drawables>
+    <!-- id="LauncherIcon" es la convencion que enlaza con launcherIcon
+         del manifest. El PNG se genera por codigo (ver generate_icon.py). -->
+    <bitmap id="LauncherIcon" filename="launcher_icon.png" />
+</drawables>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<properties>
+    <!-- Vacio por defecto: sin credenciales ni URLs en el repo.
+         El usuario la rellena desde Garmin Connect mobile. -->
+    <property id="proxyUrl" type="string"></property>
+</properties>

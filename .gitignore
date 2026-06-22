@@ -1,0 +1,14 @@
+# Secretos: nunca al repo
+.env
+
+# Clave privada de firma de Connect IQ (personal e intransferible)
+developer_key
+*.der
+
+# Python
+__pycache__/
+*.pyc
+
+# Build de Connect IQ
+bin/
+gen/

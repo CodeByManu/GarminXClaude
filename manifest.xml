@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
+    <!--
+        type="watchface"      -> instala como cara de reloj
+        entry="ClaudeUsageApp" -> clase AppBase de arranque
+        minApiLevel="3.1.0"    -> nivel minimo del SDK que requerimos
+        launcherIcon          -> icono 40x40 generado por codigo
+    -->
+    <iq:application id="4ba0aad69e8d4ac4817f618dc61c4901" type="watchface" name="@Strings.AppName" entry="ClaudeUsageApp" launcherIcon="@Drawables.LauncherIcon" minApiLevel="3.1.0">
+        <!-- Forerunner 255 Music -->
+        <iq:products>
+            <iq:product id="fr255m"/>
+        </iq:products>
+        <!-- Communications: makeWebRequest desde el background service.
+             Background: registerForTemporalEvent + getServiceDelegate. -->
+        <iq:permissions>
+            <iq:uses-permission id="Background"/>
+            <iq:uses-permission id="Communications"/>
+        </iq:permissions>
+        <iq:languages>
+            <iq:language>eng</iq:language>
+        </iq:languages>
+        <iq:barrels/>
+    </iq:application>
+</iq:manifest>

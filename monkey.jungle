@@ -1,0 +1,4 @@
+# Archivo de build de Connect IQ (formato "jungle").
+# Para un proyecto simple con un solo manifest basta con apuntarlo.
+# El compilador descubre source/ y resources/ automaticamente.
+project.manifest = manifest.xml

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<strings>
+    <string id="AppName">Claude Usage</string>
+
+    <!-- Textos del menu de settings en Garmin Connect mobile -->
+    <string id="ProxyUrlTitle">Proxy URL</string>
+    <string id="ProxyUrlPrompt">URL completa de tu proxy, p.ej. https://mi-proxy.example.com/usage</string>
+</strings>
